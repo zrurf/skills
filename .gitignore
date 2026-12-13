@@ -1,0 +1,8 @@
+.vscode
+.idea
+.vs
+.zcode
+
+.DS_Store
+
+/.tmp/
